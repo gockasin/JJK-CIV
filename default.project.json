@@ -1,0 +1,26 @@
+{
+  "name": "JJK-CIV",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "src/ReplicatedStorage/Shared"
+      },
+      "Remotes": {
+        "$className": "Folder",
+        "RequestLobby": { "$className": "RemoteEvent" },
+        "SelectSlot": { "$className": "RemoteEvent" },
+        "LobbySnapshot": { "$className": "RemoteEvent" },
+        "SelectionResult": { "$className": "RemoteEvent" }
+      }
+    },
+    "ServerScriptService": {
+      "$path": "src/ServerScriptService"
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "$path": "src/StarterPlayer/StarterPlayerScripts"
+      }
+    }
+  }
+}

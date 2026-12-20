@@ -11,11 +11,3 @@ sourcemap.json
 .vscode/settings.json
 Thumbs.db
 .DS_Store
-
-# Obsidian: personal settings rewritten on every open
-.obsidian/workspace*.json
-.obsidian/cache
-.obsidian/plugins/
-
-# ChatGPT's local scratch files
-.review/
